@@ -29,5 +29,8 @@ public class Main {
         } else {
             System.out.println("The number " + number + " is not divisible by four hundred");
         }
+
+        // Closing the resources.
+        scanner.close();
     }
 }
